@@ -1,0 +1,1 @@
+Erre az oldalra kéne kerülnie a manuális kód átvizsgálás feladatnak
