@@ -1,3 +1,4 @@
-Welcome to the commons-rdf wiki!
+Házi feladat dokumentáció!
 
-* [Alma](https://google.com)
+* [SonarQube feladat](https://github.com/kcsombi/commons-rdf/wiki/SonarQube-feladat)
+* [Manuális kód átvizsgálás](https://github.com/kcsombi/commons-rdf/wiki/SonarQube-feladat)
